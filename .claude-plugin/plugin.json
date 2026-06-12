@@ -1,0 +1,17 @@
+{
+  "name": "social-media-team",
+  "version": "0.1.1",
+  "description": "Your full social media team in one plugin: brand voice capture, platform-native writers, AI-generated images and branded carousels, publishing through your connected tools, and a loop that learns from your results.",
+  "author": {
+    "name": "Stephen Flanagan - The AI Impact"
+  },
+  "keywords": [
+    "social-media",
+    "content",
+    "repurposing",
+    "brand-voice",
+    "carousels",
+    "publishing"
+  ],
+  "license": "MIT"
+}

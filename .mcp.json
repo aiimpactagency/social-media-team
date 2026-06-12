@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "Blotato": {
+      "type": "http",
+      "url": "https://mcp.blotato.com/mcp"
+    },
+    "Higgsfield": {
+      "type": "http",
+      "url": "https://mcp.higgsfield.ai/mcp"
+    },
+    "Canva": {
+      "type": "http",
+      "url": "https://mcp.canva.com/mcp"
+    },
+    "Facebook": {
+      "type": "http",
+      "url": "https://mcp.facebook.com/ads"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "the-ai-impact",
+  "owner": {
+    "name": "Stephen Flanagan - The AI Impact"
+  },
+  "metadata": {
+    "description": "The AI Impact plugin marketplace.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "social-media-team",
+      "source": "./",
+      "description": "Your full social media team in one plugin: brand voice capture, platform-native writers, AI-generated images and branded carousels, publishing through your connected tools, and a loop that learns from your results.",
+      "version": "0.1.1"
+    }
+  ]
+}
